@@ -157,7 +157,6 @@ export const COMBOS = [
 
 export const FAQS = [
   { q: 'Is this a live workshop or a recording?', a: 'This is a 2-hour, live, in-person workshop at FGIIT Academy, Surat. You will learn directly from the faculty and can ask questions during the live Q&A session.' },
-  { q: 'What will I learn in the Peptides & Anabolic Science Workshop?', a: 'You will learn about **peptides for bodybuilding, GH secretagogues, recovery peptides, GLP-1 medicines, anabolic science, muscle growth, hormonal functions, and potential side effects**. The workshop also explores scientific evidence, safety concerns, and client education.' },
   { q: 'Who should attend this Peptides & Anabolic Science Workshop?', a: 'This workshop is suitable for **personal trainers, fitness coaches, bodybuilders, advanced lifters, nutrition students, and gym owners** who want to understand peptide science and bodybuilding research.' },
   { q: 'Will I receive a certificate after completing the workshop?', a: 'Yes, participants who successfully complete the workshop will receive a **Certificate of Participation from FGIIT**.' },
   { q: 'Will you teach dosing or where to buy peptides?', a: 'No. This is a science and safety workshop. We cover how peptides work, the available evidence, potential risks, and relevant regulations—not dosing protocols or product sourcing.' },
@@ -166,4 +165,5 @@ export const FAQS = [
   { q: 'Can I get a refund?', a: 'No. Workshop fees are non-refundable once your seat is booked.' },
   { q: 'Where is the workshop venue?', a: '2, Gomzi, Near Sumul Dairy Road, Katargam, Surat – 395004. Map and parking details are sent with your ticket.' },
   { q: 'Who do I contact if I have questions before booking?', a: 'Tap the WhatsApp button anywhere on this page, and our team will help you with your queries.' },
+  { q: 'What will I learn in the Peptides & Anabolic Science Workshop?', a: 'You will learn about **peptides for bodybuilding, GH secretagogues, recovery peptides, GLP-1 medicines, anabolic science, muscle growth, hormonal functions, and potential side effects**. The workshop also explores scientific evidence, safety concerns, and client education.' },
 ];
