@@ -101,6 +101,11 @@ export const pad = (n) => String(n).padStart(2, '0');
 
 /** Accordion item using native <details> for accessibility. */
 export function Faq({ q, a, defaultOpen = false }) {
+  const answer = a.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+    part.startsWith('**') && part.endsWith('**')
+      ? <strong key={i}>{part.slice(2, -2)}</strong>
+      : part
+  );
   return (
     <details className="faq-item" open={defaultOpen}>
       <summary>
@@ -108,7 +113,7 @@ export function Faq({ q, a, defaultOpen = false }) {
         <i className="faq-plus" aria-hidden="true" />
       </summary>
       <div className="faq-a">
-        <p>{a}</p>
+        <p>{answer}</p>
       </div>
     </details>
   );

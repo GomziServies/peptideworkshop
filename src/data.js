@@ -74,7 +74,9 @@ export const CATEGORIES = [
     sym: 'Rp',
     no: '02',
     name: 'Recovery peptides',
-    examine: 'How much of the recovery peptide evidence is based on animal or lab research, and what is still unknown in People',
+    claim: 'Marketed to support tissue repair, reduce inflammation, and speed recovery.',
+    claimHighlight: 'tissue repair',
+    examine: 'How much of the recovery peptide evidence is based on animal or lab research, and what is still unknown in people.',
     examineHighlight: 'recovery peptide',
   },
   {
@@ -110,9 +112,9 @@ export const OUTCOMES = [
   { t: 'Understand how they work', d: 'What peptides are and how they act in the body, without jargon.' },
   { t: 'Know the categories', d: 'GH secretagogues, recovery peptides and GLP-1s: what each claims to do.' },
   { t: 'Separate myth from evidence', d: 'What the research actually shows, and where it stops.' },
-  { t: 'Spot the risks', d: 'Side effects, contamination and the problem with unverified products.' },
+  { t: 'Spot the risks', d: 'Understand peptide side effect, contamination and the problem with unverified products.', dHighlight: 'peptide side effect,' },
   { t: 'Know the law in India', d: "What's approved, what needs a prescription, and what isn't approved." },
-  { t: 'Answer clients with confidence', d: 'What to say, when to refer to a doctor, and natural alternatives: sleep, food, training.' },
+  { t: 'Answer clients with confidence', d: 'What to say about peptides, when to refer to a doctor, and natural alternatives for muscle recovery: sleep, food, training.' },
 ];
 
 export const AUDIENCE = [
@@ -154,13 +156,14 @@ export const COMBOS = [
 ];
 
 export const FAQS = [
-  { q: 'Is this a live workshop or a recording?', a: 'This is a 2-hour, live, in-person workshop at FGIIT Academy, Surat. You learn with the faculty in the room and can ask questions during the live Q&A.' },
-  { q: 'Will you teach dosing or where to buy?', a: 'No. This is a science and safety workshop. We cover how peptides work, the evidence, the risks and the law, not protocols or sourcing.' },
-  { q: 'Do I need a science background?', a: 'No. We explain everything in plain language, starting from what a peptide actually is.' },
-  { q: 'What should I bring?', a: 'A notebook and your questions. Everything else is provided.' },
-  { q: 'Is lunch included?', a: 'It’s a 2-hour session, so there is no lunch break.' },
-  { q: 'What certificate will I get?', a: 'An FGIIT Certificate of Participation with a unique ID you can verify.' },
+  { q: 'Is this a live workshop or a recording?', a: 'This is a 2-hour, live, in-person workshop at FGIIT Academy, Surat. You will learn directly from the faculty and can ask questions during the live Q&A session.' },
+  { q: 'What will I learn in the Peptides & Anabolic Science Workshop?', a: 'You will learn about **peptides for bodybuilding, GH secretagogues, recovery peptides, GLP-1 medicines, anabolic science, muscle growth, hormonal functions, and potential side effects**. The workshop also explores scientific evidence, safety concerns, and client education.' },
+  { q: 'Who should attend this Peptides & Anabolic Science Workshop?', a: 'This workshop is suitable for **personal trainers, fitness coaches, bodybuilders, advanced lifters, nutrition students, and gym owners** who want to understand peptide science and bodybuilding research.' },
+  { q: 'Will I receive a certificate after completing the workshop?', a: 'Yes, participants who successfully complete the workshop will receive a **Certificate of Participation from FGIIT**.' },
+  { q: 'Will you teach dosing or where to buy peptides?', a: 'No. This is a science and safety workshop. We cover how peptides work, the available evidence, potential risks, and relevant regulations—not dosing protocols or product sourcing.' },
+  { q: 'How will this workshop help me as a fitness professional?', a: 'It will help you build scientific knowledge about peptides, anabolic science, and muscle growth so you can address client questions more confidently and understand when to refer them to a medical professional.' },
+  { q: 'What should I bring to the workshop?', a: 'Bring a notebook and your questions. Everything else is provided.' },
   { q: 'Can I get a refund?', a: 'No. Workshop fees are non-refundable once your seat is booked.' },
-  { q: 'Where is the venue?', a: '2, Gomzi, Near Sumul dairy road, Katargam, Surat-395004. Map and parking details are sent with your ticket.' },
-  { q: 'Who do I contact for questions?', a: 'Tap the WhatsApp button anywhere on this page and our team will reply.' },
+  { q: 'Where is the workshop venue?', a: '2, Gomzi, Near Sumul Dairy Road, Katargam, Surat – 395004. Map and parking details are sent with your ticket.' },
+  { q: 'Who do I contact if I have questions before booking?', a: 'Tap the WhatsApp button anywhere on this page, and our team will help you with your queries.' },
 ];

@@ -262,7 +262,7 @@ export default function App() {
               <li key={o.t} data-reveal style={{ '--d': i % 3 }}>
                 <em className="o-no">No. {i + 1}</em>
                 <h3>{o.t}</h3>
-                <p>{o.d}</p>
+                <p>{o.dHighlight ? <>{o.d.split(o.dHighlight)[0]}<strong>{o.dHighlight}</strong>{o.d.split(o.dHighlight)[1]}</> : o.d}</p>
               </li>
             ))}
           </ol>
@@ -462,10 +462,8 @@ export default function App() {
         {/* FAQ */}
         <section className="section wrap faq-sec" id="faq">
           <div className="sec-head center" data-reveal>
-            <span className="kicker">FAQ</span>
-            <h2>
-              Questions, <em className="serif">answered.</em>
-            </h2>
+            <span className="kicker">FAQs</span>
+            <h2>Frequently Asked Questions</h2>
           </div>
           <div className="faqs" data-reveal>
             {FAQS.map((f, i) => (
