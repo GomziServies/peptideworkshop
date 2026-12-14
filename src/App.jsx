@@ -375,7 +375,7 @@ export default function App() {
         <section className="section wrap certificate-section" id="certificate" aria-labelledby="certificate-title">
           <div className="certificate-copy" data-reveal>
             <span className="kicker">FGIIT certification</span>
-            <h2 id="certificate-title">A closer look at <em className="serif">our certificates.</em></h2>
+            <h2 id="certificate-title">A closer look at <em className="serif">our Certificates.</em></h2>
             <p>A closer look at an FGIIT Anabolic Androgenic Steroids Masterclass certificate.</p>
             <p className="certificate-note"><Icon name="cert" size={22} /><span>Your {WORKSHOP.hours}-hour Peptide &amp; Anabolic Science workshop includes an FGIIT Certificate of Participation.</span></p>
           </div>
