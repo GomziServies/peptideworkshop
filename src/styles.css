@@ -1464,7 +1464,7 @@ h2 em.serif {
   color: var(--muted);
   font-size: 0.72rem;
 }
-/* Graduate certificate photo */
+/* Certificate preview */
 .certificate-section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -1495,8 +1495,8 @@ h2 em.serif {
   color: var(--accent-deep);
 }
 .certificate-preview {
-  width: 100%;
-  max-width: 586px;
+  width: 90%;
+  max-width: 400px;
   margin: 0;
   padding: 12px;
   justify-self: center;
@@ -1509,7 +1509,6 @@ h2 em.serif {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1;
   object-fit: contain;
   border-radius: 6px;
 }

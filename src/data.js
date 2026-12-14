@@ -50,15 +50,15 @@ export const FOUNDER = {
 export const TESTIMONIALS = [];
 
 export const SESSION_PHOTOS = [
-  { src: './sessions/individual-guidance.jpeg', alt: 'A trainer guiding a participant during an in-person physique assessment', label: 'Face-to-face guidance', caption: 'Focused conversations with our faculty.', position: '50% 25%' },
-  { src: './sessions/online-session.png', alt: 'An online group learning session displayed on a laptop screen', label: 'Online learning at FGIIT', caption: 'Learn alongside fellow fitness professionals.', width: 1280, height: 960 },
   { src: './sessions/certificate-group.png', alt: 'FGIIT students and faculty holding certificates together in a classroom', label: 'Students at FGIIT', caption: 'Real people. Shared learning.', width: 1436, height: 994, zoom: 1.16 },
+  { src: './masterclass-certificate-graduate.png', alt: 'An FGIIT graduate holding an Anabolic Androgenic Steroids Masterclass certificate', label: 'FGIIT certification', caption: 'A proud graduate with his masterclass certificate.', position: '50% 15%', fit: 'cover', width: 1500, height: 1500 },
+  { src: './sessions/online-session.png', alt: 'An online group learning session displayed on a laptop screen', label: 'Online learning at FGIIT', caption: 'Learn alongside fellow fitness professionals.', width: 1280, height: 960 },
 ];
 
 export const PROBLEMS = [
-  'Advice online mixes real research with marketing and guesswork.',
-  'Fake and untested products are common, and the risks are rarely mentioned.',
-  'A trainer who can explain the facts calmly earns trust that lasts.',
+  'Advice online about peptides for bodybuilding mixes real research with marketing and guesswork.',
+  'Fake and untested peptide products are common, and the risks are rarely mentioned.',
+  'A trainer who can explain anabolic science, muscle growth, and hormonal functions calmly earns trust that lasts.',
 ];
 
 export const CATEGORIES = [
@@ -66,15 +66,16 @@ export const CATEGORIES = [
     sym: 'GHs',
     no: '01',
     name: 'GH secretagogues',
-    claim: 'Marketed to raise growth hormone release for muscle, fat loss and sleep.',
+    claim: 'Marketed to increase growth hormone release for muscle growth, fat loss, and sleep.',
+    claimHighlight: 'growth hormone release',
     examine: 'What the studies measured, in whom, and how far the claims go beyond them.',
   },
   {
     sym: 'Rp',
     no: '02',
     name: 'Recovery peptides',
-    claim: 'Marketed to speed up healing of tendons, ligaments and muscle.',
-    examine: 'How much of the evidence is animal or lab research, and what is still unknown in people.',
+    examine: 'How much of the recovery peptide evidence is based on animal or lab research, and what is still unknown in People',
+    examineHighlight: 'recovery peptide',
   },
   {
     sym: 'G1',
@@ -96,11 +97,12 @@ export const MYTHS = [
   },
   {
     myth: 'GLP-1s are just a gym shortcut for fat loss.',
-    fact: 'They are prescription medicines with real benefits under medical supervision, and real side effects without it.',
+    fact: 'They are prescription GLP-1 medicines with real benefits under medical supervision, and real side effects without it.',
+    factHighlight: 'GLP-1 medicines',
   },
   {
     myth: 'A good trainer should tell clients what to take.',
-    fact: "A trainer's job is to educate and refer. Diagnosis, prescription and dosing belong with a doctor.",
+    fact: "A trainer's role is to educate clients about peptides for bodybuilding and muscle growth, and refer them to a doctor. Diagnosis, prescription, and dosing belong with a doctor.",
   },
 ];
 

@@ -90,7 +90,7 @@ export default function App() {
                 </span>
               </h1>
               <p className="lead" data-reveal style={{ '--d': 2 }}>
-                Two focused hours with FGIIT. Understand the names, examine the evidence and ask your questions face to face — with a room full of people who take fitness science seriously.
+                Two focused hours with FGIIT. Understand peptides for bodybuilding, anabolic science, muscle growth, and hormonal function. Examine the evidence and ask your questions face to face, with a room full of people who take fitness science seriously.
               </p>
               <ul className="hero-highlights" data-reveal style={{ '--d': 2 }}>
                 <li><Icon name="clock" size={15} /> {WORKSHOP.hours} focused hours</li>
@@ -147,33 +147,13 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section wrap live-section" id="live-sessions">
-          <div className="live-intro" data-reveal>
-            <div>
-              <span className="kicker">The FGIIT experience</span>
-              <h2>Real classrooms.<br /><em className="serif">Real conversations.</em></h2>
-            </div>
-          </div>
-          <div className="session-gallery">
-            {SESSION_PHOTOS.map((photo, i) => (
-              <figure className="session-photo" key={photo.src} data-reveal style={{ '--d': i }}>
-                <div className="session-photo-image" style={{ '--photo-zoom': photo.zoom || 1 }}>
-                  <img src={photo.src} alt={photo.alt} width={photo.width || (i === 0 ? 2340 : i === 1 ? 4096 : 695)} height={photo.height || (i === 0 ? 3120 : i === 1 ? 2304 : 477)} style={{ objectPosition: photo.position }} loading="lazy" />
-                </div>
-                <figcaption><span>{photo.label}</span><p>{photo.caption}</p></figcaption>
-              </figure>
-            ))}
-          </div>
-          <p className="gallery-note">A glimpse of FGIIT teaching and student life. Photos from previous academy sessions.</p>
-        </section>
-
         {/* PROBLEM */}
         <section className="section wrap problem">
           <div className="problem-head" data-reveal>
             <h2>
-              Your clients are already asking.
+              Your clients are asking about bodybuilding peptides.
               <br />
-              <em className="serif">Do you have a straight answer?</em>
+              <em className="serif">Do you have a Straight answer?</em>
             </h2>
           </div>
           <div className="notes">
@@ -204,18 +184,38 @@ export default function App() {
                   </span>
                   <span className="cat-no">Category {c.no}</span>
                   <h3>{c.name.replace(/(^|\s)([a-z])/g, (_, s, ch) => s + ch.toUpperCase())}</h3>
-                  <div className="cat-claim">
+                  {c.claim && <div className="cat-claim">
                     <em>The claim</em>
-                    <p>{c.claim}</p>
-                  </div>
+                    <p>{c.claimHighlight ? <>{c.claim.split(c.claimHighlight)[0]}<strong>{c.claimHighlight}</strong>{c.claim.split(c.claimHighlight)[1]}</> : c.claim}</p>
+                  </div>}
                   <div className="cat-exam">
                     <em>What we examine</em>
-                    <p>{c.examine}</p>
+                    <p>{c.examineHighlight ? <>{c.examine.split(c.examineHighlight)[0]}<strong>{c.examineHighlight}</strong>{c.examine.split(c.examineHighlight)[1]}</> : c.examine}</p>
                   </div>
                 </article>
               ))}
             </div>
           </div>
+        </section>
+
+        <section className="section wrap live-section" id="live-sessions">
+          <div className="live-intro" data-reveal>
+            <div>
+              <span className="kicker">The FGIIT experience</span>
+              <h2>Real classrooms.<br /><em className="serif">Real conversations.</em></h2>
+            </div>
+          </div>
+          <div className="session-gallery">
+            {SESSION_PHOTOS.map((photo, i) => (
+              <figure className="session-photo" key={photo.src} data-reveal style={{ '--d': i }}>
+                <div className="session-photo-image" style={{ '--photo-zoom': photo.zoom || 1 }}>
+                  <img src={photo.src} alt={photo.alt} width={photo.width || (i === 0 ? 2340 : i === 1 ? 4096 : 695)} height={photo.height || (i === 0 ? 3120 : i === 1 ? 2304 : 477)} style={{ objectPosition: photo.position, objectFit: photo.fit }} loading="lazy" />
+                </div>
+                <figcaption><span>{photo.label}</span><p>{photo.caption}</p></figcaption>
+              </figure>
+            ))}
+          </div>
+          <p className="gallery-note">A glimpse of FGIIT teaching and student life. Photos from previous academy sessions.</p>
         </section>
 
         {/* MYTH → EVIDENCE */}
@@ -240,7 +240,7 @@ export default function App() {
                   <em className="fact-label">
                     <Icon name="check" size={14} /> The evidence
                   </em>
-                  <p>{m.fact}</p>
+                  <p>{m.factHighlight ? <>{m.fact.split(m.factHighlight)[0]}<strong>{m.factHighlight}</strong>{m.fact.split(m.factHighlight)[1]}</> : m.fact}</p>
                 </div>
               </article>
             ))}
@@ -376,11 +376,11 @@ export default function App() {
           <div className="certificate-copy" data-reveal>
             <span className="kicker">FGIIT certification</span>
             <h2 id="certificate-title">A closer look at <em className="serif">our certificates.</em></h2>
-            <p>A glimpse of FGIIT certification, with a graduate holding a masterclass certificate.</p>
+            <p>A closer look at an FGIIT Anabolic Androgenic Steroids Masterclass certificate.</p>
             <p className="certificate-note"><Icon name="cert" size={22} /><span>Your {WORKSHOP.hours}-hour Peptide &amp; Anabolic Science workshop includes an FGIIT Certificate of Participation.</span></p>
           </div>
           <figure className="certificate-preview" data-reveal style={{ '--d': 1 }}>
-            <img src="./masterclass-certificate-graduate.png" alt="An FGIIT graduate holding an Anabolic Androgenic Steroids Masterclass certificate" width="1500" height="1500" loading="lazy" decoding="async" />
+            <img src="./anabolic-masterclass-certificate.png" alt="FGIIT Anabolic Androgenic Steroids Masterclass certificate presented to Vedant Chauhan" width="2480" height="3508" loading="lazy" decoding="async" />
           </figure>
         </section>
 
