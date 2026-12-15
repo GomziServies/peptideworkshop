@@ -30,10 +30,14 @@ test('combo date selection uses the remote schedule even when it has no dates', 
   assert.deepEqual(availableBatches(data, 'strength', ['2027-01-24'], now), []);
 });
 
-test('sold-out batches are skipped and early bird uses the IST cutoff', () => {
+test('sold-out batches are skipped and peptide pricing stays flat at ₹499', () => {
   const data = availability([{ date: '2027-01-17', seats_left: 0 }, { date: '2027-02-21', seats_left: 25 }]);
-  assert.equal(calculateOffer(WORKSHOP, data, now).batch.date, '2027-02-21');
+  const offer = calculateOffer(WORKSHOP, data, now);
+  assert.equal(offer.batch.date, '2027-02-21');
+  assert.equal(offer.price, 499);
+  assert.equal(offer.early, false);
   const cutoff = batchEnd('2027-02-21') - WORKSHOP.earlyBirdDays * 864e5;
   assert.equal(calculateOffer(WORKSHOP, data, cutoff).price, 499);
-  assert.equal(calculateOffer(WORKSHOP, data, cutoff + 1).price, 999);
+  assert.equal(calculateOffer(WORKSHOP, data, cutoff + 1).price, 499);
+  assert.equal(calculateOffer(WORKSHOP, data, cutoff).early, false);
 });

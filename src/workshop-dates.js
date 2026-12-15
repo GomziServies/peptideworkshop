@@ -17,9 +17,10 @@ export function calculateOffer(workshop, availability, now = Date.now()) {
   const upcoming = availableBatches(availability, workshop.slug, workshop.batches, now);
   const batch = upcoming.find((candidate) => candidate.seats_left !== 0) || upcoming[0] || { id: '', date: '', seatsTaken: 0 };
   const noBatches = upcoming.length === 0;
-  const ebEnd = noBatches ? null : new Date(batchEnd(batch.date) - workshop.earlyBirdDays * DAY);
+  const hasEarlyBird = workshop.earlyBirdOff > 0 && workshop.earlyBirdDays > 0;
+  const ebEnd = !noBatches && hasEarlyBird ? new Date(batchEnd(batch.date) - workshop.earlyBirdDays * DAY) : null;
   const diff = ebEnd ? Math.max(0, ebEnd.getTime() - now) : 0;
-  const early = !noBatches && now <= ebEnd.getTime();
+  const early = Boolean(ebEnd && now <= ebEnd.getTime());
   const seatsTaken = batch.seatsTaken;
   const seatsLeft = noBatches ? 0 : batch.seats_left ?? Math.max(0, workshop.seatsTotal - seatsTaken);
   return {

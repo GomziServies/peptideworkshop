@@ -6,7 +6,7 @@
 
 export const SITE = {
   brand: 'FGIIT Fitness Academy',
-  whatsapp: '', // TODO: WhatsApp number with country code, digits only, e.g. '9198XXXXXXXX'
+  whatsapp: '918866842520',
   phone: '', // TODO
   address: '2, Gomzi, Near Sumul dairy road, Katargam, Surat-395004',
   shortAddress: 'Katargam, Surat',
@@ -21,8 +21,8 @@ export const WORKSHOP = {
   code: 'PW-02',
   name: 'Peptide & Anabolic Science Workshop',
   short: 'Peptide Science',
-  price: 999,
-  earlyBirdOff: 500, // early bird = ₹499
+  price: 499,
+  earlyBirdOff: 0, // flat workshop price; no early-bird discount
   earlyBirdDays: 10,
   hours: 2,
   format: '2-hour live, in-person workshop',

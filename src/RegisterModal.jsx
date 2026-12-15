@@ -18,7 +18,7 @@ const ROLES = ['Trainer', 'Student', 'Athlete', 'Other'];
 const SOURCES = ['Instagram', 'Friend', 'Gym', 'WhatsApp', 'Other'];
 
 const batchEnd = (date) => new Date(`${date}T23:59:59+05:30`).getTime();
-const isEarly = (date, now) => now <= batchEnd(date) - WORKSHOP.earlyBirdDays * DAY;
+const isEarly = (date, now) => WORKSHOP.earlyBirdOff > 0 && now <= batchEnd(date) - WORKSHOP.earlyBirdDays * DAY;
 
 /** Same rules as the server's priceBooking(). */
 function quote(pkg, batch, seats, now) {
