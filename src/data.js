@@ -36,7 +36,7 @@ export const WORKSHOP = {
 };
 
 export const FOUNDER = {
-  name: 'Mr. Gautam Jani',
+  name: 'Dr. Gautam Jani',
   role: 'Founder, FGIIT Fitness Academy',
   photo: './gautam-jani.jpeg',
   photoAlt: "Mr. Gautam Jani, founder of FGIIT, writing notes at his desk",
