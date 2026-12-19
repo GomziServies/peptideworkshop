@@ -1495,8 +1495,8 @@ h2 em.serif {
   color: var(--accent-deep);
 }
 .certificate-preview {
-  width: 90%;
-  max-width: 400px;
+  width: 100%;
+  max-width: 560px;
   margin: 0;
   padding: 12px;
   justify-self: center;

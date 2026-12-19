@@ -158,7 +158,7 @@ export const COMBOS = [
 export const FAQS = [
   { q: 'Is this a live workshop or a recording?', a: 'This is a 2-hour, live, in-person workshop at FGIIT Academy, Surat. You will learn directly from the faculty and can ask questions during the live Q&A session.' },
   { q: 'Who should attend this Peptides & Anabolic Science Workshop?', a: 'This workshop is suitable for **personal trainers, fitness coaches, bodybuilders, advanced lifters, nutrition students, and gym owners** who want to understand peptide science and bodybuilding research.' },
-  { q: 'What certificate will I get?', a: 'An FGIIT Certificate of Participation with a unique ID you can verify after completing the Weightlifting & Powerlifting Masterclass.' },
+  { q: 'What certificate will I get?', a: 'An FGIIT Certificate of Participation issued after attending the Peptide & Anabolic Science Workshop.' },
   { q: 'Will you teach dosing or where to buy peptides?', a: 'No. This is a science and safety workshop. We cover how peptides work, the available evidence, potential risks, and relevant regulations—not dosing protocols or product sourcing.' },
   { q: 'How will this workshop help me as a fitness professional?', a: 'It will help you build scientific knowledge about peptides, anabolic science, and muscle growth so you can address client questions more confidently and understand when to refer them to a medical professional.' },
   { q: 'What should I bring to the workshop?', a: 'Bring a notebook and your questions. Everything else is provided.' },

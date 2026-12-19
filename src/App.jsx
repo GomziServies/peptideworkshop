@@ -376,11 +376,18 @@ export default function App() {
           <div className="certificate-copy" data-reveal>
             <span className="kicker">FGIIT certification</span>
             <h2 id="certificate-title">A closer look at <em className="serif">our Certificates.</em></h2>
-            <p>A closer look at an FGIIT Anabolic Androgenic Steroids Masterclass certificate.</p>
+            <p>A closer look at a sample FGIIT Peptide &amp; Anabolic Science Workshop Certificate of Participation.</p>
             <p className="certificate-note"><Icon name="cert" size={22} /><span>Your {WORKSHOP.hours}-hour Peptide &amp; Anabolic Science workshop includes an FGIIT Certificate of Participation.</span></p>
           </div>
           <figure className="certificate-preview" data-reveal style={{ '--d': 1 }}>
-            <img src="./anabolic-masterclass-certificate.png" alt="FGIIT Anabolic Androgenic Steroids Masterclass certificate presented to Vedant Chauhan" width="2480" height="3508" loading="lazy" decoding="async" />
+            <img
+              src="./peptide-workshop-certificate.jpg"
+              alt="Sample FGIIT Peptide & Anabolic Science Workshop Certificate of Participation presented to Chirag Bhayal"
+              width="3508"
+              height="2480"
+              loading="lazy"
+              decoding="async"
+            />
           </figure>
         </section>
 
