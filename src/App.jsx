@@ -3,6 +3,7 @@ import { SITE, WORKSHOP, FOUNDER, TESTIMONIALS, SESSION_PHOTOS, PROBLEMS, CATEGO
 import { useReveal, useOffer, seatLine, formatINR, formatDate, waLink, pad, Faq, Logo, Icon, MobileBar, TopBar, bookable } from './shared.jsx';
 import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
+import BookSlotPopup from './BookSlotPopup.jsx';
 
 /* Live peptide and anabolic science: real academy photography,
    a compact editorial syllabus, and a two-hour classroom schedule. */
@@ -505,6 +506,14 @@ export default function App() {
 
       <MobileBar offer={offer} onRegister={register} />
       <RegisterModal open={open} onClose={close} offer={offer} initialPackage={pkg} />
+      <BookSlotPopup
+        offer={offer}
+        onBook={register}
+        paused={open}
+        image="./peptide-science-hero.png"
+        imageAlt="Peptide and anabolic science vial held in a gloved hand beside a science note and book"
+        imagePosition="52% 40%"
+      />
     </>
   );
 }
