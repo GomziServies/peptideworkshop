@@ -10,7 +10,7 @@ function saveChoice(choice) {
   try { window.localStorage.setItem(STORAGE_KEY, choice); } catch {}
 }
 function enableMetaPixel(pixelId) {
-  if (!pixelId || window.__fgiitMetaPixelLoaded === pixelId) return;
+  if (!pixelId || window.__fgiitMetaPixelLoaded === pixelId || window.fbq) return;
   const f = window;
   if (!f.fbq) {
     const n = function (...args) { if (n.callMethod) n.callMethod.apply(n, args); else n.queue.push(args); };
