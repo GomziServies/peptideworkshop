@@ -4,6 +4,7 @@ import { useReveal, useOffer, seatLine, formatINR, formatDate, waLink, pad, Faq,
 import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
 import BookSlotPopup from './BookSlotPopup.jsx';
+import MaintenanceWindow from './MaintenanceWindow.jsx';
 
 /* Live peptide and anabolic science: real academy photography,
    a compact editorial syllabus, and a two-hour classroom schedule. */
@@ -64,7 +65,7 @@ export default function App() {
             <a href="#price">Price</a>
           </nav>
           <button className="btn btn-sm" onClick={register}>
-            {cta} · {formatINR(offer.price)}
+            {cta}{offer.noBatches ? '' : ` · ${formatINR(offer.price)}`}
           </button>
         </div>
       </header>
@@ -100,7 +101,7 @@ export default function App() {
               </ul>
               <div className="cta-row" data-reveal style={{ '--d': 3 }}>
                 <button className="btn" onClick={register}>
-                  {cta} · {formatINR(offer.price)} <Icon name="arrow" />
+                  {cta}{offer.noBatches ? '' : ` · ${formatINR(offer.price)}`} <Icon name="arrow" />
                 </button>
                 <a className="btn btn-soft" href={waLink()} target="_blank" rel="noreferrer">
                   <Icon name="chat" /> Ask on WhatsApp
@@ -490,7 +491,7 @@ export default function App() {
               </h2>
               <div className="cta-row center">
                 <button className="btn" onClick={register}>
-                  {cta} · {formatINR(offer.price)} <Icon name="arrow" />
+                  {cta}{offer.noBatches ? '' : ` · ${formatINR(offer.price)}`} <Icon name="arrow" />
                 </button>
                 <a className="btn btn-soft" href={waLink()} target="_blank" rel="noreferrer">
                   <Icon name="chat" /> Ask on WhatsApp
@@ -509,10 +510,15 @@ export default function App() {
       <BookSlotPopup
         offer={offer}
         onBook={register}
-        paused={open}
+        paused={open || Boolean(offer.availabilityError)}
         image="./peptide-science-hero.png"
         imageAlt="Peptide and anabolic science vial held in a gloved hand beside a science note and book"
         imagePosition="52% 40%"
+      />
+      <MaintenanceWindow
+        error={offer.availabilityError}
+        onRetry={offer.refreshAvailability}
+        retrying={offer.availabilityLoading}
       />
     </>
   );
