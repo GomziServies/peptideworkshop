@@ -117,12 +117,16 @@ export default function App() {
 
             <div className="hero-visual live-visual" data-reveal style={{ '--d': 2 }}>
               <figure className="live-portrait">
-                <img src="./peptide-science-hero.webp" alt="Peptide and anabolic science vial held in a gloved hand beside a science note and book" width="900" height="985" fetchPriority="high" />
-                <span className="photo-tag"><i aria-hidden="true" /> Inside FGIIT</span>
-                <figcaption>
-                  <span>In the room. In the conversation.</span>
-                  <b>Where science<br />gets a straight answer.</b>
-                </figcaption>
+                <video
+                  src="./hero-workshop.mp4"
+                  poster="./peptide-science-hero.webp"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="metadata"
+                  aria-label="FGIIT Surat Peptide & Anabolic Science Workshop preview video"
+                />
               </figure>
               <div className="live-photo-foot">
                 <span><b>Surat</b>FGIIT Academy</span>
