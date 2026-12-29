@@ -9,6 +9,9 @@ export const formatINR = (n) => '₹' + Number(n).toLocaleString('en-IN');
 export const formatDate = (iso, opts = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) =>
   iso ? new Date(iso + 'T12:00:00+05:30').toLocaleDateString('en-IN', { ...opts, timeZone: 'Asia/Kolkata' }) : 'Dates to be announced';
 
+export const offerDateText = (offer, opts) =>
+  offer?.batch?.date ? formatDate(offer.batch.date, opts) : offer?.dateLabel || formatDate('');
+
 export const waLink = (text = `Hi FGIIT, I have a question about the ${WORKSHOP.name} workshop.`) =>
   `https://wa.me/${SITE.whatsapp || ''}?text=${encodeURIComponent(text)}`;
 

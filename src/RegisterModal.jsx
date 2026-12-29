@@ -412,11 +412,12 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
   const aria = (k) => ({ 'aria-invalid': errors[k] ? 'true' : 'false', 'aria-describedby': errors[k] ? `err-${k}` : undefined });
 
   const effectiveBatch = form.batch || offer.batch?.id || '';
+  const workshopDurationLabel = WORKSHOP.format || (WORKSHOP.hours ? `${WORKSHOP.hours}-hour workshop` : 'Live workshop');
   const packages = [
     {
       id: 'single',
       name: WORKSHOP.short,
-      note: '1-day workshop',
+      note: workshopDurationLabel,
       was: WORKSHOP.price,
       loadingPrice: WORKSHOP.earlyBirdOff > 0 && !effectiveBatch && offer.availabilityLoading,
       ...quote('single', effectiveBatch, form.seats, now),
@@ -520,7 +521,7 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
         ) : (
           <form onSubmit={submit} noValidate aria-busy={busy}>
             <div className="rf-head">
-              <span className="rf-kicker">Book your seat · 1-day workshop</span>
+              <span className="rf-kicker">Book your seat · {workshopDurationLabel}</span>
               <h2 id="rf-title">{WORKSHOP.name}</h2>
             </div>
             {offer.noBatches && <p className="rf-alert info" role="status">New workshop dates will be announced soon. Bookings are currently closed.</p>}

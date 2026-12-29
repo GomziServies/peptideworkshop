@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { SITE, WORKSHOP } from './data.js';
-import { formatDate, Icon, Logo, seatLine } from './shared.jsx';
+import { Icon, Logo, offerDateText, seatLine } from './shared.jsx';
 
 const SHOW_DELAY_MS = 12000;
 
@@ -78,9 +78,7 @@ export default function BookSlotPopup({
 
   if (!visible) return null;
 
-  const dateText = offer.batch?.date
-    ? formatDate(offer.batch.date, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
-    : offer.dateLabel || 'New dates coming soon';
+  const dateText = offerDateText(offer, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
   const venueText = SITE.shortAddress || SITE.address;
   const hasEarlyBird = Boolean(offer.early && offer.save > 0);
   const badgeText = hasEarlyBird

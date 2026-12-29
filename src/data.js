@@ -26,7 +26,7 @@ export const WORKSHOP = {
   earlyBirdDays: 10,
   hours: 2,
   format: '2-hour live, in-person workshop',
-  timeLabel: 'Time TBA', // The weekday comes from the batch date managed in admin.
+  timeLabel: '11:00 AM – 1:00 PM',
   seatsTotal: 25,
   // Loading fallback. Published dates are managed in FGIIT > Workshop Dates.
   batches: [
@@ -50,9 +50,9 @@ export const FOUNDER = {
 export const TESTIMONIALS = [];
 
 export const SESSION_PHOTOS = [
-  { src: './sessions/certificate-group.png', alt: 'FGIIT students and faculty holding certificates together in a classroom', label: 'Students at FGIIT', caption: 'Real people. Shared learning.', width: 1436, height: 994, zoom: 1.16 },
-  { src: './masterclass-certificate-graduate.png', alt: 'An FGIIT graduate holding an Anabolic Androgenic Steroids Masterclass certificate', label: 'FGIIT certification', caption: 'A proud graduate with his masterclass certificate.', position: '50% 15%', fit: 'cover', width: 1500, height: 1500 },
-  { src: './sessions/online-session.png', alt: 'An online group learning session displayed on a laptop screen', label: 'Online learning at FGIIT', caption: 'Learn alongside fellow fitness professionals.', width: 1280, height: 960 },
+  { src: './sessions/certificate-group.webp', alt: 'FGIIT students and faculty holding certificates together in a classroom', label: 'Students at FGIIT', caption: 'Real people. Shared learning.', width: 1000, height: 692, zoom: 1.16 },
+  { src: './masterclass-certificate-graduate.webp', alt: 'An FGIIT graduate holding an Anabolic Androgenic Steroids Masterclass certificate', label: 'FGIIT certification', caption: 'A proud graduate with his masterclass certificate.', position: '50% 15%', fit: 'cover', width: 900, height: 900 },
+  { src: './sessions/online-session.webp', alt: 'An online group learning session displayed on a laptop screen', label: 'Online learning at FGIIT', caption: 'Learn alongside fellow fitness professionals.', width: 1000, height: 750 },
 ];
 
 export const PROBLEMS = [

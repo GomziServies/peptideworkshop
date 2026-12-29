@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import { SITE, WORKSHOP, FOUNDER, TESTIMONIALS, SESSION_PHOTOS, PROBLEMS, CATEGORIES, MYTHS, OUTCOMES, AUDIENCE, SCHEDULE, NOT_TAUGHT, INCLUDES, COMBOS, FAQS } from './data.js';
-import { useReveal, useOffer, seatLine, formatINR, formatDate, waLink, pad, Faq, Logo, Icon, MobileBar, TopBar, bookable } from './shared.jsx';
+import { useReveal, useOffer, seatLine, formatINR, offerDateText, waLink, pad, Faq, Logo, Icon, MobileBar, TopBar, bookable } from './shared.jsx';
 import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
 import BookSlotPopup from './BookSlotPopup.jsx';
@@ -36,7 +36,7 @@ export default function App() {
   const tLabel = (h) => `${Math.floor(h)}:${pad(Math.round((h % 1) * 60))}`;
 
   const facts = [
-    ['calendar', 'Date', formatDate(offer.batch.date, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })],
+    ['calendar', 'Date', offerDateText(offer, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })],
     ['clock', 'Time', WORKSHOP.timeLabel],
     ['pin', 'Venue', SITE.address],
     ['users', 'Batch', `${WORKSHOP.seatsTotal} seats`],
@@ -117,7 +117,7 @@ export default function App() {
 
             <div className="hero-visual live-visual" data-reveal style={{ '--d': 2 }}>
               <figure className="live-portrait">
-                <img src="./peptide-science-hero.png" alt="Peptide and anabolic science vial held in a gloved hand beside a science note and book" width="1199" height="1312" fetchPriority="high" />
+                <img src="./peptide-science-hero.webp" alt="Peptide and anabolic science vial held in a gloved hand beside a science note and book" width="900" height="985" fetchPriority="high" />
                 <span className="photo-tag"><i aria-hidden="true" /> Inside FGIIT</span>
                 <figcaption>
                   <span>In the room. In the conversation.</span>
@@ -427,7 +427,7 @@ export default function App() {
             <em className="slip-label">Your seat</em>
             <h3>{WORKSHOP.name}</h3>
             <p className="slip-meta">
-              {formatDate(offer.batch.date)} · {WORKSHOP.hours}-hour live workshop · Surat
+              {offerDateText(offer)} · {WORKSHOP.hours}-hour live workshop · Surat
             </p>
             <div className="slip-price">
               <b>{formatINR(offer.price)}</b>
@@ -511,7 +511,7 @@ export default function App() {
         offer={offer}
         onBook={register}
         paused={open || Boolean(offer.availabilityError)}
-        image="./peptide-science-hero.png"
+        image="./peptide-science-hero.webp"
         imageAlt="Peptide and anabolic science vial held in a gloved hand beside a science note and book"
         imagePosition="52% 40%"
       />
