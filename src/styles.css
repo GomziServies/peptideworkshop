@@ -1326,14 +1326,16 @@ h2 em.serif {
   position: relative;
   margin: 0;
   overflow: hidden;
+  aspect-ratio: 9 / 16;
   border-radius: 20px;
   background: #1e3027;
 }
 .live-portrait > img,
 .live-portrait > video {
   width: 100%;
-  height: auto;
+  height: 100%;
   display: block;
+  object-fit: cover;
 }
 .photo-tag {
   position: absolute;

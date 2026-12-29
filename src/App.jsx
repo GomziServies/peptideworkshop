@@ -119,12 +119,11 @@ export default function App() {
               <figure className="live-portrait">
                 <video
                   src="./hero-workshop.mp4"
-                  poster="./peptide-science-hero.webp"
                   autoPlay
                   loop
                   muted
                   playsInline
-                  preload="metadata"
+                  preload="auto"
                   aria-label="FGIIT Surat Peptide & Anabolic Science Workshop preview video"
                 />
               </figure>
