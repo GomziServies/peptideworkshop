@@ -114,7 +114,16 @@ export function useOffer() {
     window.addEventListener('focus', refreshAvailability);
     return () => { clearInterval(timer); window.removeEventListener('focus', refreshAvailability); };
   }, [refreshAvailability]);
-  return { ...calculateOffer(WORKSHOP, availability, now), availability, availabilityError, availabilityLoading, refreshAvailability };
+  const computed = calculateOffer(WORKSHOP, availability, now);
+  const waitingFirstLoad = !availability && availabilityLoading;
+  return {
+    ...computed,
+    ...(waitingFirstLoad ? { noBatches: false, soldOut: false, dateLabel: 'Loading dates…' } : null),
+    availability,
+    availabilityError,
+    availabilityLoading,
+    refreshAvailability,
+  };
 }
 
 /** Short human line about seats. Only shows urgency when it is true. */

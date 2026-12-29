@@ -28,11 +28,8 @@ export const WORKSHOP = {
   format: '2-hour live, in-person workshop',
   timeLabel: '11:00 AM – 1:00 PM',
   seatsTotal: 25,
-  // Loading fallback. Published dates are managed in FGIIT > Workshop Dates.
-  batches: [
-    { id: '2027-01-17', date: '2027-01-17', seatsTaken: 0 },
-    { id: '2027-02-21', date: '2027-02-21', seatsTaken: 0 },
-  ],
+  // Published dates come exclusively from the live API (FGIIT > Workshop Dates).
+  batches: [],
 };
 
 export const FOUNDER = {
@@ -142,12 +139,12 @@ export const INCLUDES = [
   'Live faculty Q&A',
 ];
 
-// Loading fallback for combo dates. The API supplies current admin-managed dates and seats.
+// Live combo dates come from the API; keep empty so stale static dates never flash.
 export const WORKSHOP_DATES = {
-  cupping: { short: 'Cupping & Recovery', batches: ['2027-01-10', '2027-02-14'] },
-  peptide: { short: 'Peptide Science', batches: ['2027-01-17', '2027-02-21'] },
-  strength: { short: 'Weightlifting & Powerlifting', batches: ['2027-01-24', '2027-02-28'] },
-  nutrition: { short: 'Healthy Recipes', batches: ['2027-01-31', '2027-03-07'] },
+  cupping: { short: 'Cupping & Recovery', batches: [] },
+  peptide: { short: 'Peptide Science', batches: [] },
+  strength: { short: 'Weightlifting & Powerlifting', batches: [] },
+  nutrition: { short: 'Healthy Recipes', batches: [] },
 };
 
 export const COMBOS = [
