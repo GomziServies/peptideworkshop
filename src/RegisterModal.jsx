@@ -501,7 +501,7 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
                 </div>
               ))}
               <div className="rf-ticket-row">
-                <span>Venue</span>
+                <span>Mode</span>
                 <b>{SITE.address}</b>
               </div>
               <div className="rf-ticket-row total">

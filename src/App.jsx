@@ -38,7 +38,7 @@ export default function App() {
   const facts = [
     ['calendar', 'Date', offerDateText(offer, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })],
     ['clock', 'Time', WORKSHOP.timeLabel],
-    ['pin', 'Venue', SITE.address],
+    ['pin', 'Mode', SITE.address],
     ['users', 'Batch', `${WORKSHOP.seatsTotal} seats`],
     ['rupee', offer.early ? 'Early bird fee' : 'Fee', formatINR(offer.price)],
   ];
@@ -79,9 +79,9 @@ export default function App() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="chips" data-reveal>
-                <span className="chip chip-lime chip-live"><i aria-hidden="true" /> Live · In person</span>
+                <span className="chip chip-lime chip-live"><i aria-hidden="true" /> Live · Online</span>
                 <span className="chip">
-                  {WORKSHOP.hours} hrs · Surat
+                  {WORKSHOP.hours} hrs · Online
                 </span>
               </p>
               <h1 data-reveal style={{ '--d': 1 }}>
@@ -124,11 +124,11 @@ export default function App() {
                   muted
                   playsInline
                   preload="auto"
-                  aria-label="FGIIT Surat Peptide & Anabolic Science Workshop preview video"
+                  aria-label="FGIIT Peptide & Anabolic Science Workshop preview video"
                 />
               </figure>
               <div className="live-photo-foot">
-                <span><b>Surat</b>FGIIT Academy</span>
+                <span><b>Live Online</b>FGIIT Academy</span>
                 <span><b>{WORKSHOP.hours} hours</b>Live learning</span>
                 <a href="#live-sessions" aria-label="See the FGIIT classroom and students"><Icon name="arrow" size={20} /></a>
               </div>
@@ -306,7 +306,7 @@ export default function App() {
                 Session <em className="serif">protocol</em>
               </h2>
               <p>
-                {WORKSHOP.hours} focused hours · In person · {WORKSHOP.seatsTotal} seats · {WORKSHOP.timeLabel}
+                {WORKSHOP.hours} focused hours · Live online · {WORKSHOP.seatsTotal} seats · {WORKSHOP.timeLabel}
               </p>
             </div>
             <ol className="protocol">
@@ -430,7 +430,7 @@ export default function App() {
             <em className="slip-label">Your seat</em>
             <h3>{WORKSHOP.name}</h3>
             <p className="slip-meta">
-              {offerDateText(offer)} · {WORKSHOP.hours}-hour live workshop · Surat
+              {offerDateText(offer)} · {WORKSHOP.hours}-hour live online workshop
             </p>
             <div className="slip-price">
               <b>{formatINR(offer.price)}</b>

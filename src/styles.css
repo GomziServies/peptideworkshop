@@ -1328,7 +1328,7 @@ h2 em.serif {
   overflow: hidden;
   aspect-ratio: 9 / 16;
   border-radius: 20px;
-  background: #1e3027;
+  background: #fff;
 }
 .live-portrait > img,
 .live-portrait > video {
@@ -1336,6 +1336,9 @@ h2 em.serif {
   height: 100%;
   display: block;
   object-fit: cover;
+}
+.live-portrait > video {
+  transform: scale(1.01);
 }
 .photo-tag {
   position: absolute;
